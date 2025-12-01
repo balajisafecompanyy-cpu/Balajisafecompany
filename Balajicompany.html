@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balaji Safe Company | Premium Tijori Safes Since 1999</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* RESET AND BASE */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            position: relative;
+            min-height: 100vh;
+        }
+        
+        /* BACKGROUND WATERMARK */
+        body::before {
+            content: "BALAJI SAFE COMPANY";
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 120px;
+            font-weight: 900;
+            color: rgba(26, 54, 93, 0.05);
+            z-index: -1;
+            white-space: nowrap;
+            letter-spacing: 20px;
+            font-family: 'Montserrat', sans-serif;
+            text-align: center;
+            pointer-events: none;
+        }
+        
+        /* Header area में background थोड़ा dark */
+        header, nav, .hero {
+            position: relative;
+            z-index: 1;
+        }
+        
+        header::before, nav::before, .hero::before {
+            display: none; /* इन sections में watermark न दिखे */
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: #1a365d;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #1a365d 0%, #2d4a7c 100%);
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo {
+            font-size: 2.2rem;
+            color: #f0b90b;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.8rem;
+            color: white;
+            margin-bottom: 5px;
+        }
+        
+        .logo-text p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        .contact-info {
+            text-align: right;
+        }
+        
+        .contact-info p {
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 8px;
+        }
+        
+        .contact-info i {
+            color: #f0b90b;
+        }
+        
+        /* NAVIGATION */
+        nav {
+            background-color: #15325c;
+            padding: 12px 0;
+            position: sticky;
+            top: 79px;
+            z-index: 999;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 1.05rem;
+        }
+        
+        .nav-links a:hover {
+            color: #f0b90b;
+        }
+        
+        .cta-button {
+            background-color: #f0b90b;
+            color: #1a365d;
+            padding: 10px 25px;
+            border-radius: 5px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        
+        .cta-button:hover {
+            background-color: #e0a800;
+            transform: translateY(-2px);
+        }
+        
+        .whatsapp-button {
+            background-color: #25D366;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-left: 10px;
+        }
+        
+        .whatsapp-button:hover {
+            background-color: #1da851;
+            transform: translateY(-2px);
+        }
+        
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(rgba(26, 54, 93, 0.85), rgba(26, 54, 93, 0.9));
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: "BALAJI SAFE COMPANY";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 100px;
+            font-weight: 900;
+            color: rgba(255, 255, 255, 0.05);
+            z-index: 0;
+            white-space: nowrap;
+            letter-spacing: 15px;
+            font-family: 'Montserrat', sans-serif;
+            pointer-events: none;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-content h2 {
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .hero-content p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+        
+        .highlight {
+            color: #f0b90b;
+            font-weight: 700;
+        }
+        
+        .years-badge {
+            display: inline-block;
+            background-color: #f0b90b;
+            color: #1a365d;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .delivery-badge {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: 700;
+            margin-top: 15px;
+            font-size: 1.1rem;
+        }
+        
+        /* PRODUCTS SECTION */
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: #f0b90b;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .products {
+            padding: 80px 0;
+            background-color: white;
+            position: relative;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+            border: 1px solid #eaeaea;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .product-img {
+            height: 220px;
+            background-color: #f5f7fa;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .product-card:hover .product-img img {
+            transform: scale(1.05);
+        }
+        
+        .image-fallback {
+            font-size: 3.5rem;
+            color: #1a365d;
+        }
+        
+        .product-size {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background-color: #1a365d;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            z-index: 2;
+        }
+        
+        .product-content {
+            padding: 25px;
+        }
+        
+        .product-content h3 {
+            margin-bottom: 10px;
+        }
+        
+        .product-specs {
+            margin: 15px 0;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .spec-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #ddd;
+        }
+        
+        .spec-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .spec-label {
+            font-weight: 500;
+            color: #555;
+        }
+        
+        .spec-value {
+            font-weight: 600;
+            color: #1a365d;
+        }
+        
+        .price {
+            color: #f0b90b;
+            font-weight: 700;
+            font-size: 1.8rem;
+            margin: 15px 0;
+            text-align: center;
+        }
+        
+        /* SPECIAL PRODUCTS */
+        .special-products {
+            padding: 80px 0;
+            background-color: #f5f7fa;
+            position: relative;
+        }
+        
+        .special-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .special-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .special-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .special-icon {
+            height: 100px;
+            width: 100px;
+            margin: 0 auto 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f8f9fa;
+        }
+        
+        .special-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* FOOTER BACKGROUND WATERMARK */
+        footer {
+            position: relative;
+        }
+        
+        footer::before {
+            content: "BALAJI SAFE COMPANY SINCE 1999";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(0deg);
+            font-size: 40px;
+            font-weight: 900;
+            color: rgba(255, 255, 255, 0.05);
+            z-index: 0;
+            white-space: nowrap;
+            letter-spacing: 5px;
+            font-family: 'Montserrat', sans-serif;
+            pointer-events: none;
+            width: 100%;
+            text-align: center;
+        }
+        
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            body::before {
+                font-size: 60px;
+                letter-spacing: 10px;
+            }
+            
+            .hero::before {
+                font-size: 50px;
+                letter-spacing: 8px;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+            
+            .contact-info {
+                text-align: center;
+            }
+            
+            .nav-container {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .hero-content h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-content p {
+                font-size: 1.1rem;
+            }
+        }
+        
+        /* LOADING ANIMATION */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .product-card {
+            animation: fadeIn 0.6s ease-out;
+        }
+        
+        .product-card:nth-child(1) { animation-delay: 0.1s; }
+        .product-card:nth-child(2) { animation-delay: 0.2s; }
+        .product-card:nth-child(3) { animation-delay: 0.3s; }
+        .product-card:nth-child(4) { animation-delay: 0.4s; }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container header-content">
+            <div class="logo-container">
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Balaji Safe Company</h1>
+                    <p>Since 1999 | Govindgarh, Jaipur, Rajasthan</p>
+                </div>
+            </div>
+            <div class="contact-info">
+                <p><i class="fas fa-user"></i> Mukesh Dayma (Proprietor)</p>
+                <p><i class="fas fa-phone"></i> +91 95718 20960</p>
+                <p><i class="fas fa-envelope"></i> mukeshkumar963623@gmail.com</p>
+            </div>
+        </div>
+    </header>
+    
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="container nav-container">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#special">Special Safes</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div>
+                <a href="#contact" class="cta-button">Free Consultation</a>
+                <a href="https://wa.me/919571820960" target="_blank" class="whatsapp-button">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="years-badge">24+ Years of Excellence</div>
+            <h2>Premium <span class="highlight">Tijori</span> Safes</h2>
+            <p>Protecting your valuables with superior security solutions since 1999. Our Tijori safes combine traditional reliability with modern security technology.</p>
+            <a href="#products" class="cta-button">Explore Our Safes</a>
+            <a href="https://wa.me/919571820960" target="_blank" class="whatsapp-button">
+                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+            </a>
+            <div class="delivery-badge">🚚 All India Home Delivery FREE</div>
+        </div>
+    </section>
+    
+    <!-- PRODUCTS SECTION -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Tijori Safe Collection</h2>
+            <div class="products-grid">
+                <!-- HOME SAFE -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="Homesafe.jpg" alt="Home Safe 3 Feet" 
+                             onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\"fas fa-home image-fallback\"></i><div class=\"product-size\">3 Feet</div>';">
+                        <div class="product-size">3 Feet</div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Home Safe - 3 Feet Tijori</h3>
+                        <p>Perfect for securing jewelry, cash, and important documents at home.</p>
+                        <div class="product-specs">
+                            <div class="spec-item">
+                                <span class="spec-label">Height:</span>
+                                <span class="spec-value">3 Feet</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Weight:</span>
+                                <span class="spec-value">550 kg</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Lock:</span>
+                                <span class="spec-value">Digital/Manual</span>
+                            </div>
+                        </div>
+                        <div class="price">₹45,000</div>
+                        <a href="https://wa.me/919571820960?text=I'm%20interested%20in%203%20feet%20Home%20Safe%20for%20₹45,000" target="_blank" class="cta-button">Buy Now on WhatsApp</a>
+                    </div>
+                </div>
+                
+                <!-- JEWELLERY SAFE -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="jewellery.jpg" alt="5 Feet Jewellery Safe" 
+                             onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\"fas fa-gem image-fallback\"></i><div class=\"product-size\">5 Feet</div>';">
+                        <div class="product-size">5 Feet</div>
+                    </div>
+                    <div class="product-content">
+                        <h3>5 Feet Jewellery Safe</h3>
+                        <p>Specialized safes with velvet-lined compartments for large jewellery collections.</p>
+                        <div class="product-specs">
+                            <div class="spec-item">
+                                <span class="spec-label">Height:</span>
+                                <span class="spec-value">5 Feet</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Weight:</span>
+                                <span class="spec-value">1600 kg</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Lock:</span>
+                                <span class="spec-value">Double Lock System</span>
+                            </div>
+                        </div>
+                        <div class="price">₹1,30,000</div>
+                        <a href="https://wa.me/919571820960?text=I'm%20interested%20in%205%20feet%20Jewellery%20Safe%20for%20₹1,30,000" target="_blank" class="cta-button">Buy Now on WhatsApp</a>
+                    </div>
+                </div>
+                
+                <!-- PETROL PUMP SAFE -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="Sarafasafe.jpg" alt="Sarafa Safe" 
+                             onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\"fas fa-gas-pump image-fallback\"></i><div class=\"product-size\">2.5 Feet</div>';">
+                        <div class="product-size">2.5 Feet</div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Petrol Pump Safe</h3>
+                        <p>Heavy-duty commercial safe designed specifically for petrol pumps.</p>
+                        <div class="product-specs">
+                            <div class="spec-item">
+                                <span class="spec-label">Height:</span>
+                                <span class="spec-value">2.5 Feet</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Weight:</span>
+                                <span class="spec-value">350 kg</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Lock:</span>
+                                <span class="spec-value">Heavy Duty Lock</span>
+                            </div>
+                        </div>
+                        <div class="price">₹34,000</div>
+                        <a href="https://wa.me/919571820960?text=I'm%20interested%20in%20Petrol%20Pump%20Safe%20for%20₹34,000" target="_blank" class="cta-button">Buy Now on WhatsApp</a>
+                    </div>
+                </div>
+                
+                <!-- SARAFA SAFE -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="Sarafasafe.jpg" alt="Sarafa Safe" 
+                             onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\"fas fa-coins image-fallback\"></i><div class=\"product-size\">4 Feet</div>';">
+                        <div class="product-size">4 Feet</div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Sarafa Safe</h3>
+                        <p>Specialized safe for jewelers and gold merchants with enhanced security features.</p>
+                        <div class="product-specs">
+                            <div class="spec-item">
+                                <span class="spec-label">Height:</span>
+                                <span class="spec-value">4 Feet</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Weight:</span>
+                                <span class="spec-value">1000 kg</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Lock:</span>
+                                <span class="spec-value">Triple Security Lock</span>
+                            </div>
+                        </div>
+                        <div class="price">₹80,000</div>
+                        <a href="https://wa.me/919571820960?text=I'm%20interested%20in%20Sarafa%20Safe%20for%20₹80,000" target="_blank" class="cta-button">Buy Now on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SPECIAL PRODUCTS -->
+    <section class="special-products" id="special">
+        <div class="container">
+            <h2 class="section-title">Specialty Products</h2>
+            <div class="special-grid">
+                <div class="special-card">
+                    <div class="special-icon">
+                        <img src="Mandirdaanpatar.jpg" alt="Mandir Daan Patra" 
+                             onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\"fas fa-temple\" style=\"font-size: 3rem; color: #1a365d;\"></i>';">
+                    </div>
+                    <h3>Mandir Daan Patra</h3>
+                    <p>Special donation boxes for temples with secure locking systems.</p>
+                    <a href="https://wa.me/919571820960?text=I'm%20interested%20in%20Mandir%20Daan%20Patra" target="_blank" class="cta-button">Enquire Now</a>
+                </div>
+                
+                <div class="special-card">
+                    <div class="special-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Customized Safes</h3>
+                    <p>Custom safes designed according to your specific requirements.</p>
+                    <a href="https://wa.me/919571820960?text=I%20need%20a%20customized%20safe" target="_blank" class="cta-button">Get Custom Quote</a>
+                </div>
+                
+                <div class="special-card">
+                    <div class="special-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>All India Delivery</h3>
+                    <p>Free delivery across India with professional installation service.</p>
+                    <a href="#contact" class="cta-button">Check Delivery</a>
+                </div>
+                
+                <div class="special-card">
+                    <div class="special-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Bulk Orders</h3>
+                    <p>Special pricing for bulk orders from businesses and institutions.</p>
+                    <a href="https://wa.me/919571820960?text=I%20want%20to%20place%20a%20bulk%20order" target="_blank" class="cta-button">Bulk Enquiry</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CONTACT SECTION -->
+    <section class="products" id="contact" style="background-color: #1a365d; color: white;">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Contact Us</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px;">
+                <div>
+                    <h3 style="color: #f0b90b;">Contact Information</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Govindgarh, Jaipur, Rajasthan</p>
+                    <p><i class="fas fa-phone"></i> +91 95718 20960 (Primary)</p>
+                    <p><i class="fas fa-phone"></i> +91 96362 39795 (Secondary)</p>
+                    <p><i class="fas fa-envelope"></i> mukeshkumar963623@gmail.com</p>
+                    
+                    <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; margin-top: 20px;">
+                        <h4><i class="fab fa-whatsapp"></i> WhatsApp Contact</h4>
+                        <p>For quick response, contact us on WhatsApp:</p>
+                        <a href="https://wa.me/919571820960" target="_blank" class="whatsapp-button" style="margin-top: 10px;">
+                            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 style="color: #f0b90b;">Quick Enquiry</h3>
+                    <form style="display: flex; flex-direction: column; gap: 15px;">
+                        <input type="text" placeholder="Your Name" style="padding: 15px; border-radius: 5px; border: none;">
+                        <input type="tel" placeholder="Phone Number" style="padding: 15px; border-radius: 5px; border: none;">
+                        <select style="padding: 15px; border-radius: 5px; border: none;">
+                            <option value="">Select Product</option>
+                            <option value="home">Home Safe - 3 Feet</option>
+                            <option value="jewellery">Jewellery Safe - 5 Feet</option>
+                            <option value="petrol">Petrol Pump Safe</option>
+                            <option value="sarafa">Sarafa Safe</option>
+                            <option value="mandir">Mandir Daan Patra</option>
+                        </select>
+                        <textarea placeholder="Your Message" rows="4" style="padding: 15px; border-radius: 5px; border: none;"></textarea>
+                        <button type="submit" style="background: #f0b90b; color: #1a365d; padding: 15px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer;">
+                            Send Enquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer style="background: #15325c; color: white; padding: 40px 0; text-align: center; position: relative;">
+        <div class="container" style="position: relative; z-index: 1;">
+            <p>&copy; 1999-2023 Balaji Safe Company. All rights reserved.</p>
+            <p>Proprietor: Mukesh Dayma | Since 1999 | Govindgarh, Jaipur, Rajasthan</p>
+            <p>Email: mukeshkumar963623@gmail.com | Phone: +91 95718 20960, +91 96362 39795</p>
+            <p style="margin-top: 20px; opacity: 0.8;">Your Security is Our Priority</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your enquiry! We will contact you shortly.');
+            this.reset();
+        });
+        
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Check images on load
+        window.addEventListener('load', function() {
+            const images = ['Homesafe.jpg', 'jewellery.jpg', 'Sarafasafe.jpg', 'Mandirdaanpatar.jpg'];
+            images.forEach(imgName => {
+                const img = new Image();
+                img.src = imgName;
+                img.onload = function() {
+                    console.log('✅ Loaded:', imgName);
+                };
+                img.onerror = function() {
+                    console.log('❌ Not found:', imgName);
+                };
+            });
+        });
+    </script>
+</body>
+</html>
